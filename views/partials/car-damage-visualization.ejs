@@ -1,0 +1,25 @@
+<% if (typeof visualizationHTML !== 'undefined' && visualizationHTML) { %> <%-
+visualizationHTML %> <% } else { %>
+<div class="car-damage-container" data-car-view="<%= carView %>">
+  <img
+    src="<%= typeof baseImagePath !== 'undefined' ? baseImagePath : ('assets/images/car-views/' + carView + '.png') %>"
+    alt="Car <%= carView %> view"
+    class="car-damage-base-image"
+  />
+  <div class="car-damage-overlay">
+    <% if (typeof damageData !== 'undefined' && damageData && damageData.length
+    > 0) { %> <% damageData.forEach(function(damage, index) { %>
+    <div
+      class="damage-circle-indicator <%= damage.badgeState === 'success' ? 'success' : 'error' %>"
+      style="
+        top: <%= 20 + (index * 10) %>%;
+        left: <%= 20 + (index * 10) %>%;
+        transform: translate(-50%, -50%);
+      "
+    >
+      <%= damage.number %>
+    </div>
+    <% }) %> <% } %>
+  </div>
+</div>
+<% } %>

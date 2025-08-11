@@ -1,0 +1,340 @@
+{
+  "front": {
+    "1": {
+      "type": "svg",
+      "svgFile": "hood.svg",
+      "position": { "x": 50, "y": 25 },
+      "positionPx": { "x": 300, "y": 110 },
+      "widthPx": 420,
+      "label": "Капот"
+    },
+    "2": {
+      "type": "svg",
+      "svgFile": "front-bumper.svg",
+      "position": { "x": 50, "y": 85 },
+      "positionPx": { "x": 300, "y": 286 },
+      "widthPx": 600,
+      "label": "Передний бампер"
+    },
+    "3": {
+      "type": "svg",
+      "svgFile": "left-headlight.svg",
+      "position": { "x": 25, "y": 45 },
+      "positionPx": { "x": 76, "y": 160 },
+      "widthPx": 100,
+      "label": "Левая фара"
+    },
+    "4": {
+      "type": "svg",
+      "svgFile": "right-headlight.svg",
+      "position": { "x": 75, "y": 45 },
+      "positionPx": { "x": 524, "y": 160 },
+      "widthPx": 100,
+      "label": "Правая фара"
+    },
+    "5": {
+      "type": "svg",
+      "svgFile": "left-fog.svg",
+      "position": { "x": 20, "y": 75 },
+      "positionPx": { "x": 50, "y": 280 },
+      "widthPx": 70,
+      "label": "Левая противотуманная фара"
+    },
+    "6": {
+      "type": "svg",
+      "svgFile": "right-fog.svg",
+      "position": { "x": 80, "y": 75 },
+      "positionPx": { "x": 550, "y": 280 },
+      "widthPx": 70,
+      "label": "Правая противотуманная фара"
+    }
+  },
+  "right": {
+    "1": {
+      "type": "svg",
+      "svgFile": "right-front-fender.svg",
+      "position": { "x": 15, "y": 35 },
+      "positionPx": { "x": 500, "y": 115 },
+      "widthPx": 135,
+      "label": "Правое переднее крыло"
+    },
+    "2": {
+      "type": "svg",
+      "svgFile": "right-front-door.svg",
+      "position": { "x": 35, "y": 45 },
+      "positionPx": { "x": 360, "y": 85 },
+      "widthPx": 156,
+      "label": "Правая передняя дверь"
+    },
+    "3": {
+      "type": "svg",
+      "svgFile": "right-rear-door.svg",
+      "position": { "x": 65, "y": 45 },
+      "positionPx": { "x": 215, "y": 82 },
+      "widthPx": 140,
+      "label": "Правая задняя дверь"
+    },
+    "4": {
+      "type": "svg",
+      "svgFile": "right-rear-fender.svg",
+      "position": { "x": 85, "y": 35 },
+      "positionPx": { "x": 130, "y": 98 },
+      "widthPx": 138,
+      "label": "Правое заднее крыло"
+    },
+    "5": {
+      "type": "svg",
+      "svgFile": "right-front-pillar.svg",
+      "position": { "x": 25, "y": 25 },
+      "positionPx": { "x": 420, "y": 54 },
+      "widthPx": 90,
+      "label": "Правая передняя стойка"
+    },
+    "6": {
+      "type": "svg",
+      "svgFile": "right-center-pillar.svg",
+      "position": { "x": 50, "y": 25 },
+      "positionPx": { "x": 281, "y": 35 },
+      "widthPx": 20,
+      "label": "Правая центральная стойка"
+    },
+    "7": {
+      "type": "svg",
+      "svgFile": "right-rear-pillar.svg",
+      "position": { "x": 75, "y": 25 },
+      "positionPx": { "x": 125, "y": 35 },
+      "widthPx": 20,
+      "label": "Правая задняя стойка"
+    },
+    "8": {
+      "type": "svg",
+      "svgFile": "right-side-mirror.svg",
+      "position": { "x": 10, "y": 30 },
+      "positionPx": { "x": 390, "y": 65 },
+      "widthPx": 20,
+      "label": "Правое зеркало"
+    },
+    "9": {
+      "type": "svg",
+      "svgFile": "right-side-skirt.svg",
+      "position": { "x": 50, "y": 75 },
+      "positionPx": { "x": 240, "y": 170 },
+      "widthPx": 20,
+      "label": "Правый порог"
+    }
+  },
+  "left": {
+    "1": {
+      "type": "svg",
+      "svgFile": "left-front-fender.svg",
+      "position": { "x": 15, "y": 35 },
+      "positionPx": { "x": 100, "y": 115 },
+      "widthPx": 135,
+      "label": "Левое переднее крыло"
+    },
+    "2": {
+      "type": "svg",
+      "svgFile": "left-front-door.svg",
+      "position": { "x": 35, "y": 45 },
+      "positionPx": { "x": 243, "y": 85 },
+      "widthPx": 156,
+      "label": "Левая передняя дверь"
+    },
+    "3": {
+      "type": "svg",
+      "svgFile": "left-rear-door.svg",
+      "position": { "x": 65, "y": 45 },
+      "positionPx": { "x": 390, "y": 82 },
+      "widthPx": 140,
+      "label": "Левая задняя дверь"
+    },
+    "4": {
+      "type": "svg",
+      "svgFile": "left-rear-fender.svg",
+      "position": { "x": 85, "y": 35 },
+      "positionPx": { "x": 470, "y": 98 },
+      "widthPx": 138,
+      "label": "Левое заднее крыло"
+    },
+    "5": {
+      "type": "svg",
+      "svgFile": "left-front-pillar.svg",
+      "position": { "x": 25, "y": 25 },
+      "positionPx": { "x": 183, "y": 54 },
+      "widthPx": 90,
+      "label": "Левая передняя стойка"
+    },
+    "6": {
+      "type": "svg",
+      "svgFile": "left-center-pillar.svg",
+      "position": { "x": 50, "y": 25 },
+      "positionPx": { "x": 323, "y": 35 },
+      "widthPx": 20,
+      "label": "Левая центральная стойка"
+    },
+    "7": {
+      "type": "svg",
+      "svgFile": "left-rear-pillar.svg",
+      "position": { "x": 75, "y": 25 },
+      "positionPx": { "x": 470, "y": 35 },
+      "widthPx": 20,
+      "label": "Левая задняя стойка"
+    },
+    "8": {
+      "type": "svg",
+      "svgFile": "left-side-mirror.svg",
+      "position": { "x": 10, "y": 30 },
+      "positionPx": { "x": 210, "y": 65 },
+      "widthPx": 20,
+      "label": "Левое зеркало"
+    },
+    "9": {
+      "type": "svg",
+      "svgFile": "left-side-skirt.svg",
+      "position": { "x": 50, "y": 75 },
+      "positionPx": { "x": 330, "y": 170 },
+      "widthPx": 20,
+      "label": "Левый порог"
+    }
+  },
+  "back": {
+    "1": {
+      "type": "svg",
+      "svgFile": "trunk-lid.svg",
+      "position": { "x": 50, "y": 25 },
+      "positionPx": { "x": 295, "y": 123 },
+      "widthPx": 340,
+      "label": "Крышка багажника"
+    },
+    "2": {
+      "type": "svg",
+      "svgFile": "rear-bumper.svg",
+      "position": { "x": 50, "y": 85 },
+      "positionPx": { "x": 292, "y": 237 },
+      "widthPx": 468,
+      "label": "Задний бампер"
+    },
+    "3": {
+      "type": "svg",
+      "svgFile": "left-tail-light.svg",
+      "position": { "x": 25, "y": 55 },
+      "positionPx": { "x": 132, "y": 119 },
+      "widthPx": 115,
+      "label": "Левый задний фонарь"
+    },
+    "4": {
+      "type": "svg",
+      "svgFile": "right-tail-light.svg",
+      "position": { "x": 75, "y": 55 },
+      "positionPx": { "x": 458, "y": 119 },
+      "widthPx": 115,
+      "label": "Правый задний фонарь"
+    }
+  },
+  "top": {
+    "1": {
+      "type": "svg",
+      "svgFile": "roof.svg",
+      "position": { "x": 50, "y": 50 },
+      "positionPx": { "x": 244, "y": 130 },
+      "widthPx": 200,
+      "label": "Крыша"
+    },
+    "2": {
+      "type": "svg",
+      "svgFile": "sunroof.svg",
+      "position": { "x": 50, "y": 35 },
+      "positionPx": { "x": 290, "y": 130 },
+      "widthPx": 60,
+      "label": "Люк"
+    },
+    "3": {
+      "type": "svg",
+      "svgFile": "left-roof-rail.svg",
+      "position": { "x": 20, "y": 50 },
+      "positionPx": { "x": 250, "y": 60 },
+      "widthPx": 185,
+      "label": "Левый рейлинг"
+    },
+    "4": {
+      "type": "svg",
+      "svgFile": "right-roof-rail.svg",
+      "position": { "x": 80, "y": 50 },
+      "positionPx": { "x": 250, "y": 200 },
+      "widthPx": 185,
+      "label": "Правый рейлинг"
+    }
+  },
+  "fallback_parts": {
+    "front": {
+      "10": {
+        "type": "circle",
+        "position": { "x": 15, "y": 60 },
+        "label": "Левая решетка радиатора"
+      },
+      "11": {
+        "type": "circle",
+        "position": { "x": 85, "y": 60 },
+        "label": "Правая решетка радиатора"
+      }
+    },
+    "right": {
+      "10": {
+        "type": "circle",
+        "position": { "x": 90, "y": 60 },
+        "label": "Правая задняя стойка (дополнительная)"
+      },
+      "11": {
+        "type": "circle",
+        "position": { "x": 20, "y": 60 },
+        "label": "Правая передняя арка"
+      }
+    },
+    "left": {
+      "10": {
+        "type": "circle",
+        "position": { "x": 90, "y": 60 },
+        "label": "Левая задняя стойка (дополнительная)"
+      },
+      "11": {
+        "type": "circle",
+        "position": { "x": 20, "y": 60 },
+        "label": "Левая передняя арка"
+      }
+    },
+    "back": {
+      "10": {
+        "type": "circle",
+        "position": { "x": 15, "y": 70 },
+        "label": "Левый задний отражатель"
+      },
+      "11": {
+        "type": "circle",
+        "position": { "x": 85, "y": 70 },
+        "label": "Правый задний отражатель"
+      }
+    },
+    "top": {
+      "10": {
+        "type": "circle",
+        "position": { "x": 30, "y": 20 },
+        "label": "Передняя часть крыши"
+      },
+      "11": {
+        "type": "circle",
+        "position": { "x": 70, "y": 80 },
+        "label": "Задняя часть крыши"
+      }
+    }
+  },
+  "colors": {
+    "success": "#007bff",
+    "error": "#f23737"
+  },
+  "fallback": {
+    "circleSize": 30,
+    "fontSize": "14px",
+    "fontWeight": "bold",
+    "textColor": "white"
+  }
+}
